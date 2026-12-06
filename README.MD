@@ -1,4 +1,4 @@
-# ShipWithZain — Software Development Portfolio
+# ShipWithZain — Software Development
 
 **ShipWithZain** is the personal portfolio of **Zain Ul Abdeen**, a software developer from Pakistan focused on building practical web applications, responsive websites, and digital products.
 
